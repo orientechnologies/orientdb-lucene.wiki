@@ -1,4 +1,4 @@
-# Entry Points
+# Entry Points Since OrientDB v 1.7
 
 The entry points for creating a new Index Engine are two:
 
@@ -126,5 +126,12 @@ The key could be:
 * The key is the value to be indexed. Could be as written before
 * The value is a Set of OIdentifiable or OIdentifiable associated with the key
 
+## Create Index from Sql
+
+You can create an index with your Index Engine with sql with this syntax
+```
+create index Foo.bar on Foo (bar) NOTUNIQUE ENGINE CUSTOM
+```
+where CUSTOM is the name of your index engine
 
 
