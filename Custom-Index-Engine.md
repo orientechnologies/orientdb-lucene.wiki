@@ -123,8 +123,8 @@ The key could be:
 ### put `void put(Object key, V value);`
 
 
-The key is the value to be indexed. Could be as written before
-The value is a Set of OIdentifiable or OIdentifiable associated with the key
+* The key is the value to be indexed. Could be as written before
+* The value is a Set of OIdentifiable or OIdentifiable associated with the key
 
 
 
