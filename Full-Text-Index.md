@@ -30,4 +30,30 @@ create index City.name on City (name) FULLTEXT ENGINE LUCENE METADATA {"analyzer
 
 ### How query a Full Text Index
 
+The full text index can be queried using the custom operator `LUCENE` using the [Query Parser Syntax](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html) of Lucene
 
+
+Example
+```
+select * from V where name LUCENE "test*"
+```
+
+will look for test, tests or tester etc..
+
+#### Working with multiple field
+
+To query multiple fields use this special syntax :
+
+```
+select * from Class where [prop1,prop2] LUCENE "query"
+```
+
+If query is a plain string the engine will parse the query using [MultiFieldQueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/MultiFieldQueryParser.html) on each indexed field
+
+To execute a more complex query on each fields surround your query with `()` brackets, to address specific field.
+
+Example
+
+```
+select * from Class where [prop1,prop2] LUCENE "(prop1:foo AND props2:bar)"
+```
