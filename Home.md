@@ -10,6 +10,8 @@ and put the jar in your OrientDB installation  under the `lib` directory. Restar
 ### How to use orientdb-lucene
 
 
+Orientdb-lucene for now supports to types of index
 
-
+1. [Full Text index](Full-Text-Index)
+2. [Spatial Index](Spatial-Index)
 
