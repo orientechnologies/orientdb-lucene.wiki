@@ -12,3 +12,12 @@ create index City.l_lon on City(latitude,longitude) SPATIAL ENGINE LUCENE
 ```
 
 ### How to query the Spatial Index
+
+Two custom operators has been added to query the Spatial Index
+
+1. NEAR: to find all Points near a given location (latitude,longitude)
+2. WITHIN: to find all Point that are within a given Shape
+
+#### NEAR
+
+#### WITHIN
