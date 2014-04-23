@@ -57,3 +57,5 @@ Example
 ```
 select * from Class where [prop1,prop2] LUCENE "(prop1:foo AND props2:bar)"
 ```
+
+With this syntax the engine parse the query using the [QueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/QueryParser.html)
