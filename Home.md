@@ -1,6 +1,6 @@
 Welcome to the orientdb-lucene wiki!
 
-orientdb-lucene is compatible with OrienDB >= 1.7
+orientdb-lucene is compatible with OrientDB >= 1.7 (also 1.7-SNAPSHOT)
 
 ### How to install orientdb-lucene
 
