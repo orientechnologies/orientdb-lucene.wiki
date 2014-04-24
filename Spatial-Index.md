@@ -62,3 +62,10 @@ Example with previous configuration
 select * from Places where [latitude,longitude] WITHIN [[51.507222,-0.1275],[55.507222,-0.1275]]
 ```
 This query will return all Places Within Given Bounding Box
+
+## Future Plans
+
+- Index All types of shape.
+- Adding more operators such as INTERSECT.
+- Extend the WITHIN operator to support not only Bounding Box.
+
