@@ -30,6 +30,7 @@ To specify `maxDistance` we have to pass a special variable in the context.
 select  from Class where [<lat field>,<long field>,$spatial] NEAR [<x>,<y>,{"maxDistance": distance}]
 ```
 the 'maxDistance' field has to be in kilometres, not radians.
+
 The query sorts the results from nearest to farthest.
 
 To know the exact distance between your Point and the Points matched, use the special variable in the context
