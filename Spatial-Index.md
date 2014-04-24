@@ -46,7 +46,9 @@ Example: How to find the nearest Place of a given point
 ```
 select *,$distance from Place where [latitude,longitude,$spatial] NEAR [51.507222,-0.1275,{"maxDistance":1}]
 ```
-#### WITHIN
+#### WITHIN 
+
+For now only Bounding Box is supported
 
 Syntax
 
