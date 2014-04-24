@@ -47,3 +47,16 @@ Example: How to find the nearest Place of a given point
 select *,$distance from Place where [latitude,longitude,$spatial] NEAR [51.507222,-0.1275,{"maxDistance":1}]
 ```
 #### WITHIN
+
+Syntax
+
+```
+select  from Class where [<lat field>,<long field>] WITHIN [ [ <lng1>, <lat1> ] , [ <lng2>, <lat2> ] ... ]
+```
+
+Example with previous configuration
+
+```
+select * from Places where [latitude,longitude] WITHIN [[51.507222,-0.1275],[55.507222,-0.1275]]
+```
+This query will return all Places Within Given Bounding Box
