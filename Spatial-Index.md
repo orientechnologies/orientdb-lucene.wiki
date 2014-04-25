@@ -10,7 +10,15 @@ To create the spatial index on City use this syntax.
 ```
 create index Place.l_lon on Place(latitude,longitude) SPATIAL ENGINE LUCENE
 ```
-
+The Index can also be created with the Java Api
+```
+OSchema schema = databaseDocumentTx.getMetadata().getSchema();
+OClass oClass = schema.createClass("Place");
+oClass.createProperty("latitude", OType.DOUBLE);
+oClass.createProperty("longitude", OType.DOUBLE);
+oClass.createProperty("name", OType.STRING);
+oClass.createIndex("Place.latitude_longitude", "SPATIAL", null, null, "LUCENE", new String[] { "latitude", "longitude" });
+```
 ### How to query the Spatial Index
 
 Two custom operators has been added to query the Spatial Index
