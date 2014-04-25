@@ -28,6 +28,15 @@ Example
 create index City.name on City (name) FULLTEXT ENGINE LUCENE METADATA {"analyzer":"org.apache.lucene.analysis.en.EnglishAnalyzer"}
 ```
 
+The Index can also be created with the Java Api
+
+```
+OSchema schema = databaseDocumentTx.getMetadata().getSchema();
+OClass oClass = schema.createClass("Foo");
+oClass.createProperty("name", OType.STRING);
+oClass.createIndex("City.name", "FULLTEXT", null, null, "LUCENE", new String[] { "name"});
+```
+
 ### How query a Full Text Index
 
 The full text index can be queried using the custom operator `LUCENE` using the [Query Parser Syntax](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html) of Lucene
