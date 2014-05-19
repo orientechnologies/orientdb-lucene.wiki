@@ -5,6 +5,7 @@ orientdb-lucene is compatible with OrientDB >= 1.7 (also 1.7-SNAPSHOT latest)
 ### How to install orientdb-lucene
 
 **Server**
+
 Go to the [releases](https://github.com/orientechnologies/orientdb-lucene/releases) page, pick up a release
 and put the jar in your OrientDB installation  under the `plugins` directory. Restart the server and start using Lucene.
 If the plugin is correctly installed, you will se a in the server log:
