@@ -43,7 +43,7 @@ Then add the orientdb-lucene dependency
 <dependency>
      <groupId>com.orientechnologies</groupId>
      <artifactId>orientdb-lucene</artifactId>
-      <version>1.7-SNAPSHOT</version>
+      <version>1.7</version>
 </dependency>
 ```
 
