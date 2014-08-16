@@ -1,4 +1,4 @@
-For now the Index Engine can only index Points. Othere Shapes like rectangles and polygons will be added in the future.
+For now the Index Engine can only index Points. Other Shapes like rectangles and polygons will be added in the future.
 
 ### How to create a Spatial Index
 
