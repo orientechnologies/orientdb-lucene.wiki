@@ -1,4 +1,4 @@
-### How to create a Full Text Index using Lucene Engine
+# Lucene Full Text Index
 
 Full text index can be created using the OrientDB SQL syntax as written [here](https://github.com/orientechnologies/orientdb/wiki/Indexes). Specify the index engine to use the lucene full text capabilities.
 Syntax:

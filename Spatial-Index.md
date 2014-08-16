@@ -1,3 +1,5 @@
+# Lucene Spatial
+
 For now the Index Engine can only index Points. Other Shapes like rectangles and polygons will be added in the future.
 
 ### How to create a Spatial Index
@@ -50,11 +52,11 @@ select *,$distance from Class where [<lat field>,<long field>,$spatial] NEAR [<x
 
 Let's take the example we have written before. We have a Spatial Index on Class `Place` on properties `latitude` and `longitude`.
 
-Example: How to find the nearest Place of a given point 
+Example: How to find the nearest Place of a given point
 ```
 select *,$distance from Place where [latitude,longitude,$spatial] NEAR [51.507222,-0.1275,{"maxDistance":1}]
 ```
-#### WITHIN 
+#### WITHIN
 
 For now only Bounding Box is supported
 
