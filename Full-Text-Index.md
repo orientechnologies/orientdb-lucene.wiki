@@ -84,7 +84,7 @@ Example
 create index Manual FULLTEXT ENGINE LUCENE STRING,STRING
 ```
 
-You can then insert values in index with insert into index:
+You can then insert values in index with insert into the index:
 
 ```
 insert into index:manual (key,rid) values(['Enrico','Rome'],#5:0)
