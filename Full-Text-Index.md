@@ -1,6 +1,6 @@
 # Lucene Full Text Index
 
-Full text index can be created using the OrientDB SQL syntax as written [here](https://github.com/orientechnologies/orientdb/wiki/Indexes). Specify the index engine to use the lucene full text capabilities.
+A full text index can be created using the OrientDB SQL syntax as written [here](https://github.com/orientechnologies/orientdb/wiki/Indexes). You must specify the index engine to use to enable the lucene full text capabilities.
 
 Syntax:
 
@@ -14,14 +14,14 @@ Example
 create index City.name on City (name) FULLTEXT ENGINE LUCENE
 ```
 
-Index can also be created on n-properties:
+An index can also be created on n-properties:
 
 Example:
 ```sql
 create index City.name_description on City (name,description) FULLTEXT ENGINE LUCENE
 ```
 
-This will create a basic lucene index on  the properties specified. If the analyzer is not specified,
+This will create a basic Lucene index on the properties specified. If the analyzer is not specified,
 the default will be the [StandardAnalyzer](http://lucene.apache.org/core/4_7_0/analyzers-common/org/apache/lucene/analysis/standard/StandardAnalyzer.html).
 To use a different analyzer use the field analyzer in the metadata JSON object in the CREATE INDEX syntax.
 
@@ -30,7 +30,7 @@ Example:
 create index City.name on City (name) FULLTEXT ENGINE LUCENE METADATA {"analyzer":"org.apache.lucene.analysis.en.EnglishAnalyzer"}
 ```
 
-The Index can also be created with the Java Api. Example:
+The Index can also be created with the Java API. Example:
 
 ```sql
 OSchema schema = databaseDocumentTx.getMetadata().getSchema();
@@ -57,20 +57,20 @@ To query multiple fields use this special syntax:
 select * from Class where [prop1,prop2] LUCENE "query"
 ```
 
-If query is a plain string the engine will parse the query using [MultiFieldQueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/MultiFieldQueryParser.html) on each indexed field.
+If the query is a plain string the engine will parse the query using [MultiFieldQueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/MultiFieldQueryParser.html) on each indexed field.
 
-To execute a more complex query on each fields surround your query with `()` parenthesis, to address specific field.
+To execute a more complex query on each field surround your query with `()` parentheses, to use specific fields.
 
 Example:
 ```sql
 select * from Class where [prop1,prop2] LUCENE "(prop1:foo AND props2:bar)"
 ```
 
-With this syntax the engine parse the query using the [QueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/QueryParser.html).
+With this syntax the engine parses the query using the [QueryParser](http://lucene.apache.org/core/4_7_0/queryparser/org/apache/lucene/queryparser/classic/QueryParser.html).
 
 ### Create a manual Lucene Index
 
-Starting from 2.1 the plugin support index creation without the need of a class
+Starting from 2.1, the plugin supports index creation without the need of a class
 
 To create a manual index use this syntax
 
@@ -84,13 +84,13 @@ Example
 create index Manual FULLTEXT ENGINE LUCENE STRING,STRING
 ```
 
-You can then insert values in index with insert into the index:
+You can then insert values in the index as follows:
 
 ```
 insert into index:manual (key,rid) values(['Enrico','Rome'],#5:0)
 ```
 
-and query the index
+and query the index:
 
 ```
 select from index:manual where key LUCENE 'Enrico'
