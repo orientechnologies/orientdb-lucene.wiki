@@ -6,7 +6,7 @@ orientdb-lucene is compatible with OrientDB >= 1.7 (also 1.7-SNAPSHOT latest)
 
 **Server Mode**
 
-Starting from OrientDB 2.0, Lucene plugin is part of the OrientDB distribution.
+*Starting from OrientDB 2.0, Lucene plugin is part of the OrientDB distribution.*
 
 Go to the [releases](https://github.com/orientechnologies/orientdb-lucene/releases) page, pick up a release
 and put the jar in your OrientDB installation  under the `plugins` directory. Restart the server and start using Lucene.
