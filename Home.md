@@ -52,7 +52,7 @@ Then add the orientdb-lucene dependency
 ### How to use orientdb-lucene
 
 
-Orientdb-lucene for now supports to types of index
+Orientdb-lucene for now supports two types of index
 
 1. [Full Text index](Full-Text-Index)
 2. [Spatial Index](Spatial-Index)
