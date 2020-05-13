@@ -1,6 +1,17 @@
 Welcome to the orientdb-lucene wiki!
 
-orientdb-lucene is compatible with OrientDB >= 1.7 (also 1.7-SNAPSHOT latest)
+## OrientDB > v2.1
+From OrientDB versions greater than 2.1 and onwards, orientdb-lucene is not a separate project anymore, but part of the OrientDB server, and thus does not require further installation. 
+
+### How to use orientdb-lucene
+
+Orientdb-lucene for now supports two types of index
+
+1. [Full Text index](Full-Text-Index)
+2. [Spatial Index](Spatial-Index)
+
+## OrientDB v[1.7,2.1] (old versions)
+orientdb-lucene is compatible with OrientDB >= 1.7 (also 1.7-SNAPSHOT latest) up to v2.1.
 
 ### How to install orientdb-lucene
 
@@ -13,7 +24,6 @@ and put the jar in your OrientDB installation  under the `plugins` directory. Re
 If the plugin is correctly installed, you will se a in the server log:
 `INFO Lucene index plugin installed and active. Lucene version: LUCENE_47 [OLuceneIndexPlugin]`
 
-
 OR
 
 Clone this project and run
@@ -22,7 +32,6 @@ Clone this project and run
 **Embedded Mode**
 
 Add the Sonatype Nexus Snapshots into your pom
-
 ```
 <repositories>
         <repository>
@@ -38,9 +47,7 @@ Add the Sonatype Nexus Snapshots into your pom
         </repository>
 </repositories>
 ```
-
 Then add the orientdb-lucene dependency
-
 ```
 <dependency>
      <groupId>com.orientechnologies</groupId>
@@ -48,11 +55,3 @@ Then add the orientdb-lucene dependency
       <version>${version}</version>
 </dependency>
 ```
-
-### How to use orientdb-lucene
-
-
-Orientdb-lucene for now supports two types of index
-
-1. [Full Text index](Full-Text-Index)
-2. [Spatial Index](Spatial-Index)
